@@ -21,25 +21,48 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 // header
 .navbar{
-  background-color:antiquewhite !important;
+  background-color:#C6DB5B !important;
 }
 
 
 // forside billede
 .hero-section {
-  background-image: url('https://images.unsplash.com/photo-1594640705123-4009f76b1afd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NzEyNjZ8MHwxfHNlYXJjaHw0fHxkZnxlbnwwfDB8fHwxNzEwNzQ0MDMzfDA&ixlib=rb-4.0.3&q=80&w=1080');
-  background-size: cover;
-  background-position: center;
-  color: #ffffff;
-  text-align: center;
-  padding: 100px 0;
+  background-color: #f8f9fa;
+  padding: 5rem 0;
 }
 
-.hero-section h1 {
+.hero-title {
   font-size: 3rem;
-  font-weight: bold;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
 }
 
-.hero-section p {
+.hero-description {
   font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-image {
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    margin: 2rem auto 0;
+  }
+}
+
+// billede karousel
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
 }
