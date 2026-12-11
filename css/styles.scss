@@ -19,91 +19,69 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 // 5. Du kan lave styling her...
 
-// header
-.navbar{
-  background-color:#C6DB5B !important;
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
 }
 
-
-// designmanual
-.hero-section {
-  background-color: #EDECE9;
-  padding: 5rem 0;
+/* Navigation */
+.navbar-brand {
+  letter-spacing: 2px;
 }
 
-.hero-title {
-  font-size: 3rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
-}
-
-.hero-description {
-  font-size: 1.2rem;
-  margin-bottom: 2rem;
-}
-
-.hero-image {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-    border-radius: 0.5rem;
-    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-    display: block;
-    margin: 2rem auto 0;
-  }
-
-@media (max-width: 767.98px) {
-  .hero-title {
-    font-size: 2.5rem;
-  }
-
-  .hero-description {
-    font-size: 1rem;
-  }
-
-  .hero-image {
-    margin: 2rem auto 0;
-  }
-}
-
-// billede karousel
-.carousel-item img {
-  height: 400px;
-  object-fit: cover;
-}
-
-
-// cases billeder
-.row img {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-// cases billedtekster
-.project-card img {
-  width: 100%;
-  height: 350px;
-  object-fit: cover;
-  display: block;
-}
-
-.billedtekst {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
-  color: black;
-  font-size: 18px;
+/* Hero */
+.hero h1 {
+  font-size: 4rem;
   font-weight: bold;
 }
 
-// footer
-.footer {
-  background-color: #C6DB5B;
-  color: #fff;
-  padding: 20px 0;
+/* Sektioner */
+section {
+  scroll-margin-top: 80px;
 }
 
-.footer p {
-  margin-bottom: 0;
+section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+section p {
+  line-height: 1.7;
+}
+
+.design-image {
+
+}
+
+/* Produktbilleder */
+.product-image {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Video */
+video {
+  border-radius: 0.5rem;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  margin-top: 3rem;
+}
+
+/* Mobil */
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  section h2 {
+    font-size: 2rem;
+  }
 }
