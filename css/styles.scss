@@ -25,7 +25,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 
 
-// forside billede
+// designmanual
 .hero-section {
   background-color: #EDECE9;
   padding: 5rem 0;
@@ -43,9 +43,14 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 
 .hero-image {
-  border-radius: 0.5rem;
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-}
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    display: block;
+    margin: 2rem auto 0;
+  }
 
 @media (max-width: 767.98px) {
   .hero-title {
