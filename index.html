@@ -1,212 +1,207 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
-	<meta charset="utf-8">
-	
-	<title>Hypedbyus</title>
-    <META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
-	
-	<meta name="robots" content="All">
-	<meta name="author" content="Udgiver">
-	<meta name="copyright" content="Information om copyright">
-	
-	<link href="css/styles.css" rel="stylesheet" type="text/css">
-	
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>hypedbyus</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Egen CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!--header-->
-<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="#">hypedbyus</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">hypedbyus</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse ms-auto" id="navbarNav">
+
+        <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#hjem">Hjem</a>
+                    <a class="nav-link" href="#designmanual">Designmanual</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#creators">Creators</a>
+                    <a class="nav-link" href="#some">SoMe</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#samarbejder">Samarbejder</a>
+                    <a class="nav-link" href="#video">Video</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#kontakt">Kontakt</a>
+                    <a class="nav-link" href="#contentplan">Contentplan</a>
                 </li>
             </ul>
         </div>
+
     </div>
 </nav>
 
-<!--stort forside billede-->
-<section class="hero-section">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-md-6">
-                <h1 class="hero-title">DESIGNMANUAL</h1>
-                <p class="hero-description">Visuel identitet for hypedbyus.</p>
-            </div>
-            <div class="col-md-6">
-                <img src="billeder/designmanual.png" alt="Hero Image" class="img-fluid hero-image">
-            </div>
-        </div>
-    </div>
-</section>
 
-<!--contentplan-->
-<section class="container py-5">
-    <div class="row">
-        <div class="col-12 text-center">
-            <h2>CONTENTPLAN</h2>
-            <img src="billeder/contentplan.png" alt="brands" class="img-fluid mt-3">
+<!-- HERO -->
+<section class="hero container py-5">
+
+    <div class="row align-items-center">
+        <div class="col-md-8">
+
+            <p class="text-uppercase">hypedbyus / 2026</p>
+
+            <h1>VORES PRODUKTER</h1>
+
+            <p>
+                En blanding af visuel identitet, kampagne, SoMe opslag og contentplan dertil.
+            </p>
+
         </div>
     </div>
+
 </section>
 
 
-<!--creators-->
-<section class="container py-5">
+<!-- DESIGNMANUAL -->
+<section id="designmanual" class="container py-5">
 
-    <!-- Overskrift -->
-    <div class="text-center mb-4">
-        <h2>MØD VORES CREATORS</h2>
+    <p>01 / VISUEL IDENTITET</p>
+    <h2>Designmanual</h2>
 
-        <!-- Knap -->
-        <a href="#" class="btn btn-primary mt-2">Læs mere om dem</a>
-    </div>
+    <p>
+        Her præsenteres den visuelle identitet og de
+        grafiske retningslinjer. Designmanualen samler logo, farver, typografi
+        og visuelle elementer i en samlet identitet.
+    </p>
 
-    <!-- Carousel -->
-    <div id="minCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="row g-4 align-items-center">
 
-        <div class="carousel-inner">
-
-            <!-- Billede 1 -->
-            <div class="carousel-item active">
-                <img src="billeder/Sinan.png"
-                     class="d-block w-100"
-                     alt="Sinan">
-            </div>
-
-            <!-- Billede 2 -->
-            <div class="carousel-item">
-                <img src="billeder/Marcus.png"
-                     class="d-block w-100"
-                     alt="Marcus">
-            </div>
-
-            <!-- Billede 3 -->
-            <div class="carousel-item">
-                <img src="billeder/Ida.png"
-                     class="d-block w-100"
-                     alt="Ida">
-            </div>
-
-            <!-- Billede 4 -->
-            <div class="carousel-item">
-                <img src="billeder/Marie.png"
-                     class="d-block w-100"
-                     alt="Marie">
-            </div>
-
-            <!-- Billede 5 -->
-            <div class="carousel-item">
-                <img src="billeder/Benedetta.png"
-                     class="d-block w-100"
-                     alt="Benedetta">
-            </div>
-
+        <div class="col-md-7">
+            <img src="billeder/designmanual.png"
+                 class="img-fluid product-image"
+                 alt="Designmanual">
         </div>
-
-        <!-- Venstre pil -->
-        <button class="carousel-control-prev" type="button"
-                data-bs-target="#minCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-
-        <!-- Højre pil -->
-        <button class="carousel-control-next" type="button"
-                data-bs-target="#minCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
 
     </div>
 
 </section>
 
-<!--kampagne video-->
-<section class="hero-section">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-md-6">
-                <h1 class="hero-title">Kampagne video</h1>
-                <p class="hero-description">Tekst om kampagnen her.</p>
-            </div>
-            <div class="col-md-6">
-                <img src="billeder/forside.png" alt="Hero Image" class="img-fluid hero-image">
-            </div>
-        </div>
-    </div>
-</section>
 
-<!--cases billeder-->
-<section class="container py-5">
+<!-- SOME OPSLAG -->
+<section id="some" class="container py-5">
 
-    <div class="text-center mb-4">
-        <h2>VORES SAMARBEJDER</h2>
-        <p>Få et lille indblik i hvilke brands vi har haft samarbejder med.</p>
-    </div>
+    <p>02 / SOCIALE MEDIER</p>
+    <h2>SoMe content</h2>
+
+    <p>
+        Et udvalg af opslag udviklet til sociale medier. Her får man et lille indblik i hvilke brands hypedbyus har haft samarbejder med.
+    </p>
 
     <div class="row g-3">
 
-        <!-- Billede 1 -->
         <div class="col-6 col-md-3">
-            <div class="position-relative project-card">
-                <img src="billeder/SinanGlowie.png" alt="Projekt 1">
-                <div class="billedtekst">Sinan X Glowie</div>
-            </div>
+            <img src="billeder/SinanGlowie.png"
+                 class="img-fluid product-image"
+                 alt="SoMe opslag 1">
         </div>
 
-        <!-- Billede 2 -->
         <div class="col-6 col-md-3">
-            <div class="position-relative project-card">
-                <img src="billeder/IdaVichy.png" alt="Projekt 2">
-                <div class="billedtekst">Ida X Vichy</div>
-            </div>
+            <img src="billeder/IdaVichy.png"
+                 class="img-fluid product-image"
+                 alt="SoMe opslag 2">
         </div>
 
-        <!-- Billede 3 -->
         <div class="col-6 col-md-3">
-            <div class="position-relative project-card">
-                <img src="billeder/SinanJulekalender.png" alt="Projekt 3">
-                <div class="billedtekst">Sinan X TV2</div>
-            </div>
+            <img src="billeder/MarcusWarner.png"
+                 class="img-fluid product-image"
+                 alt="SoMe opslag 3">
         </div>
 
-        <!-- Billede 4 -->
         <div class="col-6 col-md-3">
-            <div class="position-relative project-card">
-                <img src="billeder/MarcusWarner.png" alt="Projekt 4">
-                <div class="billedtekst">Marcus X Warner Music</div>
-            </div>
+            <img src="billeder/SinanJulekalender.png"
+                 class="img-fluid product-image"
+                 alt="SoMe opslag 4">
         </div>
 
     </div>
+
 </section>
 
-<!-- Footer -->
-<footer class="footer text-center">
-    <div class="container">
-        <p>&copy; 2026 HYPEDBYUS</p>
-        <p>ET BRAND. EN IDÉ. ET GODT MATCH.</p>
+
+<!-- KAMPAGNE VIDEOER -->
+<section id="video" class="container py-5">
+
+    <p>03 / VIDEO PRODUKTION</p>
+    <h2>Kampagne videoer</h2>
+
+    <p>
+        Kampagnevideoer produceret til digitale platforme
+        og sociale medier.
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-md-6">
+            <video class="w-100" controls>
+                <source src="billeder/videobrands.mov" type="video/mp4">
+            </video>
+            <h5 class="mt-3">01. Video til brands</h5>
+        </div>
+
+        <div class="col-md-6">
+            <video class="w-100" controls>
+                <source src="billeder/videocreators.mov" type="video/mp4">
+            </video>
+            <h5 class="mt-3">02. Video til creators</h5>
+        </div>
+
     </div>
+
+</section>
+
+
+<!-- CONTENTPLAN -->
+<section id="contentplan" class="container py-5">
+
+    <p>04 / CONTENT STRATEGI</p>
+    <h2>Contentplan</h2>
+
+    <p>
+        En oversigt over planlagt indhold og aktiviteter
+        på sociale medier.
+    </p>
+
+    <div class="row align-items-center g-4">
+
+        <div class="col-md-7">
+            <img src="billeder/contentplan.png"
+                 class="img-fluid product-image"
+                 alt="Contentplan">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center py-5">
+    <h3>HYBEDBYUS.</h3>
+    <p>ET BRAND. EN IDÉ. ET GODT MATCH.</p>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
 
 </body>
 </html>
