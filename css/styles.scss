@@ -20,9 +20,11 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 // 5. Du kan lave styling her...
 
 
+
+/* Generelt */
 body {
-  font-family: Arial, sans-serif;
-  color: #222;
+  font-family: "Helvetica Neue", sans-serif;
+  color: #000000;
 }
 
 /* Navigation */
@@ -51,21 +53,41 @@ section p {
   line-height: 1.7;
 }
 
+/* DESIGNMANUAL */
 .design-image {
-
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
 }
 
-/* Produktbilleder */
-.product-image {
+/* CREATOR BILLEDER */
+.creator-image {
   width: 100%;
   height: 350px;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
 }
 
-/* Video */
-video {
-  border-radius: 0.5rem;
+/* BRAND SAMARBEJDER */
+.brand-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* KAMPAGNE VIDEOER */
+.campaign-video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* CONTENTPLAN */
+.content-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
 }
 
 /* Footer */
@@ -75,13 +97,4 @@ footer {
   margin-top: 3rem;
 }
 
-/* Mobil */
-@media (max-width: 992px) {
-  .hero h1 {
-    font-size: 2.5rem;
-  }
 
-  section h2 {
-    font-size: 2rem;
-  }
-}
