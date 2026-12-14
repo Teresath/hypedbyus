@@ -1,21 +1,21 @@
-/* Generelt */
+/* GENERELT */
 body {
     font-family: "Helvetica Neue", sans-serif;
     color: #000000;
 }
 
-/* Navigation */
+/* NAVIGATION */
 .navbar-brand {
     letter-spacing: 2px;
 }
 
-/* Hero */
+/* HERO */
 .hero h1 {
     font-size: 4rem;
     font-weight: bold;
 }
 
-/* Sektioner */
+/* SEKTIONER */
 section {
     scroll-margin-top: 80px;
 }
@@ -33,14 +33,14 @@ section p {
 /* DESIGNMANUAL */
 .design-image {
     width: 100%;
-    height: 100px;
-    object-fit: cover;
+    height: 700px;
+    object-fit: contain;
 }
 
-/* CREATOR BILLEDER */
+/* CREATOR PRÆSENTATION */
 .creator-image {
     width: 100%;
-    height: 300px;
+    height: 600px;
     object-fit: cover;
     display: block;
 }
@@ -48,15 +48,15 @@ section p {
 /* BRAND SAMARBEJDER */
 .brand-image {
     width: 100%;
-    height: 350px;
+    height: 600px;
     object-fit: cover;
     display: block;
 }
 
-/* KAMPAGNE VIDEOER */
+/* KAMPAGNEVIDEOER */
 .campaign-video {
     width: 100%;
-    height: 800px;
+    height: 750px;
     object-fit: cover;
 }
 
@@ -67,7 +67,7 @@ section p {
     object-fit: cover;
 }
 
-/* Footer */
+/* FOOTER */
 footer {
     background-color: #C6DB5B;
     color: white;
