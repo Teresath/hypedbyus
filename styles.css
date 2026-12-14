@@ -1,0 +1,77 @@
+/* Generelt */
+body {
+    font-family: "Helvetica Neue", sans-serif;
+    color: #000000;
+}
+
+/* Navigation */
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+/* Hero */
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+/* Sektioner */
+section {
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* DESIGNMANUAL */
+.design-image {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* CREATOR BILLEDER */
+.creator-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* BRAND SAMARBEJDER */
+.brand-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+/* KAMPAGNE VIDEOER */
+.campaign-video {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+}
+
+/* CONTENTPLAN */
+.content-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: #C6DB5B;
+    color: white;
+    margin-top: 3rem;
+}
+
+
